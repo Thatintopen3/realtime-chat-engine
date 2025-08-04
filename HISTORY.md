@@ -1,1 +1,2 @@
 Historical development log for realtime-chat-engine - Entry 1
+Historical development log for realtime-chat-engine - Entry 2
